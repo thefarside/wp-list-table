@@ -1,0 +1,16 @@
+.hidden {
+	display: none;
+}
+.tablenav {
+	margin-bottom: 10px;
+}
+@media ( max-width: 782px ) {
+	.tablenav {
+		height: 30px;
+	}
+	input[type="search"] {
+		padding: 0 8px;
+		min-height: 30px;
+		height: 30px;
+	}
+}
